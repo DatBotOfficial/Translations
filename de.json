@@ -156,6 +156,7 @@
         "toggle": "Umschalten",
         "on": "Ein",
         "error": "Fehler",
+        "success": "Erfolg",
         "error.unknown": "Ein unbekannter Fehler ist aufgetreten. Bitte versuche es erneut.",
         "error.occurred": "Es ist ein Fehler aufgetreten. Bitte versuche es erneut.",
         "off": "Aus",
