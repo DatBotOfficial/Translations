@@ -53,6 +53,8 @@
         "notify.remove.error.channel_not_found": "Der Kanal {{channel}} wurde nie hinzugefügt.",
         "notify.remove.success": "Der Kanal {{channel}} wurde erfolgreich entfernt.",
         "notify.list.error.no_notifications": "Es wurden keine Twitch-Benachrichtigungen in diesem Server hinzugefügt.",
+        "reset.confirm.title": "Twitch-Benachrichtigungen zurücksetzen?",
+        "reset.confirm.description": "Das entfernt **ALLE** Twitch-Benachrichtigungen für diesen Server. Das lässt sich **nicht** rückgängig machen. Bist du sicher, dass du alle Twitch-Benachrichtigungen zurücksetzen möchtest?",
         "notify.list.title": "Twitch-Benachrichtigungen",
         "stream.live": "{{streamer}} ist jetzt live!",
         "stream.live.for": "Live seit {{duration}}",
@@ -638,6 +640,10 @@
         "interface.button.hide": "Verstecken / Zeigen",
         "interface.section.members": "Mitglieder",
         "interface.section.more": "Mehr",
-        "interface.footer": "Die Antworten auf diese Buttons siehst nur du."
+        "interface.footer": "Die Antworten auf diese Buttons siehst nur du.",
+        "presets.modal.options": "Optionen",
+        "presets.modal.locked_description": "Nur erlaubte Nutzer und Moderatoren können beitreten.",
+        "presets.modal.hidden_description": "Nur erlaubte Nutzer und Moderatoren sehen den Channel.",
+        "presets.modal.nsfw_description": "Markiert den Channel als altersbeschränkt."
     }
 }

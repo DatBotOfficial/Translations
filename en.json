@@ -34,6 +34,8 @@
         "notify.remove.success": "The channel {{channel}} has been removed successfully.",
         "notify.list.error.no_notifications": "No Twitch notifications have been configured for this server.",
         "notify.list.title": "Twitch Notifications",
+        "reset.confirm.title": "Reset Twitch notifications?",
+        "reset.confirm.description": "This will remove **ALL** Twitch notifications for this server. This cannot be undone. Are you sure you want to reset all Twitch notifications?",
         "stream.live": "{{streamer}} is now live!",
         "stream.live.for": "Live for {{duration}}",
         "stream.updated.at": "Last updated",
@@ -638,6 +640,10 @@
         "interface.button.hide": "Hide / show",
         "interface.section.members": "Members",
         "interface.section.more": "More",
-        "interface.footer": "Only you see the answers to these buttons."
+        "interface.footer": "Only you see the answers to these buttons.",
+        "presets.modal.options": "Options",
+        "presets.modal.locked_description": "Only allowed users and moderators can join.",
+        "presets.modal.hidden_description": "Only allowed users and moderators can see the channel.",
+        "presets.modal.nsfw_description": "Marks the channel as age-restricted."
     }
 }
