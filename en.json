@@ -641,6 +641,10 @@
         "interface.button.hide": "Hide / show",
         "interface.section.members": "Members",
         "interface.section.more": "More",
-        "interface.footer": "Only you see the answers to these buttons."
+        "interface.footer": "Only you see the answers to these buttons.",
+        "presets.modal.options": "Options",
+        "presets.modal.locked_description": "Only allowed users and moderators can join.",
+        "presets.modal.hidden_description": "Only allowed users and moderators can see the channel.",
+        "presets.modal.nsfw_description": "Marks the channel as age-restricted."
     }
 }

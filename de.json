@@ -641,6 +641,10 @@
         "interface.button.hide": "Verstecken / Zeigen",
         "interface.section.members": "Mitglieder",
         "interface.section.more": "Mehr",
-        "interface.footer": "Die Antworten auf diese Buttons siehst nur du."
+        "interface.footer": "Die Antworten auf diese Buttons siehst nur du.",
+        "presets.modal.options": "Optionen",
+        "presets.modal.locked_description": "Nur erlaubte Nutzer und Moderatoren können beitreten.",
+        "presets.modal.hidden_description": "Nur erlaubte Nutzer und Moderatoren sehen den Channel.",
+        "presets.modal.nsfw_description": "Markiert den Channel als altersbeschränkt."
     }
 }
