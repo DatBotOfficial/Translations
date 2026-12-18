@@ -660,5 +660,16 @@
         "presets.modal.locked_description": "Nur erlaubte Nutzer und Moderatoren können beitreten.",
         "presets.modal.hidden_description": "Nur erlaubte Nutzer und Moderatoren sehen den Channel.",
         "presets.modal.nsfw_description": "Markiert den Channel als altersbeschränkt."
+    },
+    "settings": {
+        "none": "Für diesen Server sind keine zusätzlichen Einstellungen freigeschaltet.",
+        "unavailable": "Diese Einstellung ist für diesen Server nicht freigeschaltet.",
+        "invalid": "Dieser Wert ist nicht erlaubt.",
+        "changed": "**{{setting}}** ist jetzt `{{value}}`.",
+        "allowed": "Erlaubt: {{values}}",
+        "allowed_length": "Erlaubt: {{min}} bis {{max}} Zeichen",
+        "flags.TEMPVOICE_MULTIPLE_CHANNELS": "Wie viele Temp-Channels ein Nutzer gleichzeitig besitzen darf.",
+        "flags.TEMPVOICE_DELETE_DELAY": "Wie viele Sekunden ein leerer Temp-Channel bleibt, bevor er gelöscht wird.",
+        "flags.TEMPVOICE_AUTO_TRANSFER_OWNER": "Ob der Channel an jemand anderen übergeht, wenn der Owner ihn verlässt."
     }
 }

@@ -660,5 +660,16 @@
         "presets.modal.locked_description": "Only allowed users and moderators can join.",
         "presets.modal.hidden_description": "Only allowed users and moderators can see the channel.",
         "presets.modal.nsfw_description": "Marks the channel as age-restricted."
+    },
+    "settings": {
+        "none": "There are no extra settings unlocked for this server.",
+        "unavailable": "This setting isn't unlocked for this server.",
+        "invalid": "This value isn't allowed.",
+        "changed": "**{{setting}}** is now `{{value}}`.",
+        "allowed": "Allowed: {{values}}",
+        "allowed_length": "Allowed: {{min}} to {{max}} characters",
+        "flags.TEMPVOICE_MULTIPLE_CHANNELS": "How many temp channels one user may own at the same time.",
+        "flags.TEMPVOICE_DELETE_DELAY": "Seconds an empty temp channel stays before it is deleted.",
+        "flags.TEMPVOICE_AUTO_TRANSFER_OWNER": "Whether ownership passes on when the owner leaves."
     }
 }
