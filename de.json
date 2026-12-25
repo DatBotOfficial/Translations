@@ -471,6 +471,10 @@
         "dm.blocked_channel": "Du bist für diesen Temp-Channel auf **{{guild}}** gesperrt.",
         "dm.blocked_server": "Du darfst auf **{{guild}}** keine Temp-Channels nutzen.",
         "dm.cooldown": "Du erstellst Channels zu schnell. Du kannst {{time}} einen neuen erstellen.",
+        "dm.create_failed_reason": "Dein Temp-Channel auf **{{guild}}** konnte nicht erstellt werden. {{reason}}",
+        "failure.permissions": "Mir fehlen Rechte: {{permissions}}.",
+        "failure.nsfw": "Der Channel ist als NSFW markiert, und Discord lässt dich deshalb vermutlich nicht hinein.",
+        "failure.unknown": "Der Grund ist unbekannt.",
         "dm.create_failed": "Dein Temp-Channel auf **{{guild}}** konnte nicht erstellt werden. Bitte gib dem Team Bescheid.",
         "error.generic": "Etwas ist schiefgelaufen: {{reason}}",
         "error.invalid_bitrate": "Bitte gib eine Bitrate zwischen {{min}} und {{max}} kbps ein.",
@@ -599,7 +603,7 @@
         "preset.list.option": "Limit: {{limit}}",
         "preset.list.select": "Preset öffnen",
         "preset.list.title.server": "Server-Presets",
-        "preset.list.description.server": "**Pro Preset:** Startwerte für Temp-Channels, die damit erstellt werden. ⭐ ist der Standard.\n-# Rollen für alle Temp-Channels gehören zu „Team“.",
+        "preset.list.description.server": "**Pro Preset:** Startwerte für Temp-Channels, die damit erstellt werden. ⭐ ist der Server-Standard. Ohne ⭐ gelten die Standardwerte des Bots.\n-# Rollen für alle Temp-Channels gehören zu „Team“.",
         "preset.list.title.user": "Deine Presets",
         "preset.list.description.user": "Deine persönlichen Presets gelten auf jedem Server. ⭐ markiert das, das auf diesem Server für deine Channels genutzt wird.",
         "preset.modal.allowed": "Erlaubte Nutzer",
@@ -627,7 +631,8 @@
         "preset.template_default": "Standardname",
         "presets.button.custom": "Eigenes Preset",
         "presets.default": "Standard-Preset: {{name}}",
-        "presets.no_default": "Noch kein Standard-Preset. Wähle eine Vorlage oder erstelle ein eigenes.",
+        "presets.bot_defaults": "Standardwerte des Bots: offen, ohne Nutzerlimit.",
+        "presets.no_default": "Der Server-Standard entspricht den Standardwerten des Bots. Wähle eine Vorlage oder erstelle ein eigenes Preset, um ihn zu ändern.",
         "presets.select.template": "Mit einer Vorlage starten",
         "reset.title": "Temp Voice zurücksetzen",
         "reset.text": "Das löscht **alle** Temp-Voice-Einstellungen und Presets dieses Servers. Bestehende Temp-Channels bleiben, bis sie leer sind.",
@@ -797,6 +802,12 @@
         "preset.select.member_roles_description": "Bekommt jeder, solange er im Temp-Channel ist. Rollen, die jemand schon hatte, bleiben.",
         "preset.roles_not_grantable": "Nicht übernommen: {{roles}}. Die Rolle steht über deiner oder meiner, lässt sich nicht vergeben, hat gefährliche Berechtigungen oder ist Moderatorrolle, Pflichtrolle oder gesperrt.",
         "test.roles_not_grantable": "{{creator}}: Diese Rollen aus dem Preset kann ich nicht vergeben: {{roles}}. Sie stehen über meiner, haben gefährliche Berechtigungen oder sind Moderatorrolle, Pflichtrolle oder gesperrt."
+    },
+    "user_settings": {
+        "title": "Deine Einstellungen",
+        "description": "Gelten für dich auf allen Servern.",
+        "tempvoice_dms.title": "DMs von Temp Voice",
+        "tempvoice_dms.description": "Der Bot schreibt dir, wenn mit deinem Temp-Channel etwas nicht geklappt hat."
     },
     "settings": {
         "none": "Für diesen Server sind keine zusätzlichen Einstellungen freigeschaltet.",
