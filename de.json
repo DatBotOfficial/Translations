@@ -671,6 +671,7 @@
         "test.button.live": "Live-Test",
         "test.explanation": "**Einrichtung prüfen** sucht nach Konfigurationsproblemen, ohne etwas zu ändern.\n**Live-Test** erstellt einen Test-Channel, ändert ihn, postet das Panel und eine Log-Nachricht und löscht ihn wieder.",
         "test.category_full": "Die Kategorie **{{category}}** ist voll (50 Channels).",
+        "test.category_overrides": "In der Kategorie **{{category}}** sind Rechte gesetzt, die dem Bot selbst fehlen: **{{permissions}}**. Er kann sie nicht auf neue Channels übertragen, zum Beispiel wirkt ein Mute dort nicht. Gib dem Bot diese Rechte.",
         "test.category_missing": "Die Kategorie von {{creator}} existiert nicht mehr.",
         "test.creator_missing": "Der Creator-Channel `{{id}}` existiert nicht mehr.",
         "test.creator_ok": "{{creator}} funktioniert (Preset: {{preset}}).",
