@@ -471,6 +471,8 @@
         "dm.blocked_channel": "You are blocked from this temp channel on **{{guild}}**.",
         "dm.blocked_server": "You aren't allowed to use temp channels on **{{guild}}**.",
         "dm.cooldown": "You're creating channels too fast. You can create a new one {{time}}.",
+        "dm.move_failed_reason": "I couldn't move you into your temp channel on **{{guild}}**. {{reason}}",
+        "log.move_failed": "{{user}} couldn't be moved into their temp channel: {{reason}}",
         "dm.create_failed_reason": "Your temp channel on **{{guild}}** couldn't be created. {{reason}}",
         "failure.permissions": "I'm missing permissions: {{permissions}}.",
         "failure.nsfw": "The channel is marked as NSFW, which is probably why Discord doesn't let you in.",

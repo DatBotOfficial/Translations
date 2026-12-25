@@ -471,6 +471,8 @@
         "dm.blocked_channel": "Du bist für diesen Temp-Channel auf **{{guild}}** gesperrt.",
         "dm.blocked_server": "Du darfst auf **{{guild}}** keine Temp-Channels nutzen.",
         "dm.cooldown": "Du erstellst Channels zu schnell. Du kannst {{time}} einen neuen erstellen.",
+        "dm.move_failed_reason": "Ich konnte dich auf **{{guild}}** nicht in deinen Temp-Channel verschieben. {{reason}}",
+        "log.move_failed": "{{user}} konnte nicht in den eigenen Temp-Channel verschoben werden: {{reason}}",
         "dm.create_failed_reason": "Dein Temp-Channel auf **{{guild}}** konnte nicht erstellt werden. {{reason}}",
         "failure.permissions": "Mir fehlen Rechte: {{permissions}}.",
         "failure.nsfw": "Der Channel ist als NSFW markiert, und Discord lässt dich deshalb vermutlich nicht hinein.",
