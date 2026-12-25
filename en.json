@@ -783,7 +783,19 @@
         "presets.modal.options": "Options",
         "presets.modal.locked_description": "Only allowed users and moderators can join.",
         "presets.modal.hidden_description": "Only allowed users and moderators can see the channel.",
-        "presets.modal.nsfw_description": "Marks the channel as age-restricted."
+        "presets.modal.nsfw_description": "Marks the channel as age-restricted.",
+        "behaviour.allowed_presets.title": "Allowed presets",
+        "behaviour.allowed_presets.description": "Which presets owners can load in their temp channel. New channels always start with the server preset unless there is a personal one.",
+        "preset.scope.server_description": "Presets of the server that are marked as \"Selectable\".",
+        "preset.scope.user_description": "Save and load presets of their own, and use one as default.",
+        "preset.select.position": "Position of new channels",
+        "preset.select.position_description": "\"Below the creator channel\" only works in the same category, otherwise Discord decides.",
+        "preset.position.discord": "Discord decides",
+        "preset.position.bottom": "At the bottom",
+        "preset.position.below_creator": "Right below the creator channel",
+        "preset.select.member_roles": "Roles in the channel",
+        "preset.select.member_roles_description": "Everyone has them while they are in the temp channel. Roles someone already had stay.",
+        "preset.roles_not_grantable": "Not added: {{roles}}. The role is above yours or mine, can't be assigned, or has dangerous permissions."
     },
     "settings": {
         "none": "There are no extra settings unlocked for this server.",
