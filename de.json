@@ -795,7 +795,8 @@
         "preset.position.below_creator": "Direkt unter dem Creator-Channel",
         "preset.select.member_roles": "Rollen im Channel",
         "preset.select.member_roles_description": "Bekommt jeder, solange er im Temp-Channel ist. Rollen, die jemand schon hatte, bleiben.",
-        "preset.roles_not_grantable": "Nicht übernommen: {{roles}}. Die Rolle steht über deiner oder meiner, lässt sich nicht vergeben oder hat gefährliche Berechtigungen."
+        "preset.roles_not_grantable": "Nicht übernommen: {{roles}}. Die Rolle steht über deiner oder meiner, lässt sich nicht vergeben, hat gefährliche Berechtigungen oder ist auf dem Server Moderatorrolle oder gesperrt.",
+        "test.roles_not_grantable": "{{creator}}: Diese Rollen aus dem Preset kann ich nicht vergeben: {{roles}}. Sie stehen über meiner, haben gefährliche Berechtigungen oder sind Moderatorrolle oder gesperrt."
     },
     "settings": {
         "none": "Für diesen Server sind keine zusätzlichen Einstellungen freigeschaltet.",

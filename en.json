@@ -795,7 +795,8 @@
         "preset.position.below_creator": "Right below the creator channel",
         "preset.select.member_roles": "Roles in the channel",
         "preset.select.member_roles_description": "Everyone has them while they are in the temp channel. Roles someone already had stay.",
-        "preset.roles_not_grantable": "Not added: {{roles}}. The role is above yours or mine, can't be assigned, or has dangerous permissions."
+        "preset.roles_not_grantable": "Not added: {{roles}}. The role is above yours or mine, can't be assigned, has dangerous permissions, or is a moderator or blocked role of the server.",
+        "test.roles_not_grantable": "{{creator}}: I can't give out these roles of the preset: {{roles}}. They are above mine, have dangerous permissions, or are moderator or blocked roles."
     },
     "settings": {
         "none": "There are no extra settings unlocked for this server.",
