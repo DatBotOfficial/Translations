@@ -1303,8 +1303,8 @@
         "setup.channel.panel.description": "The bot posts its message with the menu there. Choose a channel or let the bot create one.",
         "setup.channel.new": "Create a new channel",
         "setup.channel.tickets": "Where do the tickets open?",
-        "setup.channel.tickets.description": "Each ticket is its own private channel in this Discord category. With threads they are below the channel above instead.",
-        "setup.channel.parent": "Empty = the bot creates a category",
+        "setup.channel.tickets.description": "Each ticket is its own private channel, in a Discord category if you like. With threads they are below the channel above instead.",
+        "setup.channel.parent": "Empty = no category",
         "setup.channel.missing": "Choose a channel or let the bot create one.",
         "setup.channel.permissions": "I'm missing permissions in that channel: {{permissions}}",
         "setup.panel_message.title": "Message in the channel",
@@ -1455,6 +1455,8 @@
         "setup.order.title": "Order",
         "setup.order.description": "This is the order members see the topics in. Pick one and move it.",
         "setup.order.top": "To the top",
-        "setup.order.bottom": "To the bottom"
+        "setup.order.bottom": "To the bottom",
+        "setup.channel.new_parent": "Create a new category",
+        "setup.channel.no_parent": "Without a category"
     }
 }

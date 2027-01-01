@@ -1303,8 +1303,8 @@
         "setup.channel.panel.description": "Dort postet der Bot die Nachricht mit dem Menü. Wähle einen Kanal oder lass den Bot einen erstellen.",
         "setup.channel.new": "Neuen Kanal erstellen",
         "setup.channel.tickets": "Wo öffnen sich die Tickets?",
-        "setup.channel.tickets.description": "Jedes Ticket ist ein eigener privater Kanal in dieser Discord-Kategorie. Mit Threads hängen sie stattdessen unter dem Kanal oben.",
-        "setup.channel.parent": "Leer = der Bot erstellt eine Kategorie",
+        "setup.channel.tickets.description": "Jedes Ticket ist ein eigener privater Kanal, auf Wunsch in einer Discord-Kategorie. Mit Threads hängen sie stattdessen unter dem Kanal oben.",
+        "setup.channel.parent": "Leer = keine Kategorie",
         "setup.channel.missing": "Wähle einen Kanal oder lass den Bot einen erstellen.",
         "setup.channel.permissions": "In diesem Kanal fehlen mir Rechte: {{permissions}}",
         "setup.panel_message.title": "Nachricht im Kanal",
@@ -1455,6 +1455,8 @@
         "setup.order.title": "Reihenfolge",
         "setup.order.description": "In dieser Reihenfolge sehen Mitglieder die Themen. Wähle eins aus und verschiebe es.",
         "setup.order.top": "Ganz nach oben",
-        "setup.order.bottom": "Ganz nach unten"
+        "setup.order.bottom": "Ganz nach unten",
+        "setup.channel.new_parent": "Neue Kategorie erstellen",
+        "setup.channel.no_parent": "Ohne Kategorie"
     }
 }
