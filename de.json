@@ -1356,7 +1356,7 @@
         "color.red": "Rot",
         "question.description": "Mitglieder beantworten sie, bevor das Ticket aufgeht. Bis zu 5, es geht auch ohne.",
         "question.empty": "Keine Fragen, das Ticket öffnet sofort.",
-        "question.add": "Hinzufügen",
+        "question.add": "Feld hinzufügen",
         "question.remove": "Frage entfernen …",
         "question.preview": "Formular ausprobieren",
         "question.type.short": "Frage",
@@ -1429,6 +1429,20 @@
         "answer.change": "Ändern",
         "answer.files_again": "Wenn du etwas änderst, musst du deine Dateien neu hochladen.",
         "answer.test": "Test: So sehen es Mitglieder, es wird aber kein Ticket erstellt.",
-        "answer.test_done": "Das Formular funktioniert. Jetzt wäre ein Ticket erstellt worden."
+        "answer.test_done": "Das Formular funktioniert. Jetzt wäre ein Ticket erstellt worden.",
+        "question.type.short_description": "Kurze Antwort in einer Zeile",
+        "question.type.long_description": "Längere Antwort mit mehreren Zeilen",
+        "question.type.number_description": "Nur Zahlen, auf Wunsch mit Grenzen",
+        "question.type.date_description": "Tag, Uhrzeit, Monat oder Jahr",
+        "question.type.link_description": "Link zu einer Website",
+        "question.type.menu_description": "Aufklappbare Liste mit bis zu 25 Antworten",
+        "question.type.radio_description": "Bis zu 10 sichtbare Antworten, eine ist wählbar",
+        "question.type.checkboxes_description": "Bis zu 10 sichtbare Antworten, mehrere sind wählbar",
+        "question.type.checkbox_description": "Ein einzelnes Ja oder Nein",
+        "question.type.file_description": "Bis zu 10 Bilder oder andere Dateien",
+        "question.type.user_description": "Mitglieder vom Server auswählen",
+        "question.type.role_description": "Rollen vom Server auswählen",
+        "question.type.user_or_role_description": "Mitglieder und Rollen in einem Feld auswählen",
+        "question.type.channel_description": "Kanäle vom Server auswählen"
     }
 }

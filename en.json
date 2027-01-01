@@ -1356,7 +1356,7 @@
         "color.red": "Red",
         "question.description": "Members answer them before the ticket opens. Up to 5, none is fine too.",
         "question.empty": "No questions, the ticket opens right away.",
-        "question.add": "Add",
+        "question.add": "Add a field",
         "question.remove": "Remove a question …",
         "question.preview": "Try the form",
         "question.type.short": "Question",
@@ -1429,6 +1429,20 @@
         "answer.change": "Change",
         "answer.files_again": "If you change something, you have to upload your files again.",
         "answer.test": "Test: members see it like this, but no ticket is created.",
-        "answer.test_done": "The form works. A ticket would have been created now."
+        "answer.test_done": "The form works. A ticket would have been created now.",
+        "question.type.short_description": "A short answer in one line",
+        "question.type.long_description": "A longer answer with several lines",
+        "question.type.number_description": "Only numbers, with limits if you like",
+        "question.type.date_description": "A day, time, month or year",
+        "question.type.link_description": "A link to a website",
+        "question.type.menu_description": "A dropdown with up to 25 answers",
+        "question.type.radio_description": "Up to 10 visible answers, one can be picked",
+        "question.type.checkboxes_description": "Up to 10 visible answers, several can be picked",
+        "question.type.checkbox_description": "A single yes or no",
+        "question.type.file_description": "Up to 10 images or other files",
+        "question.type.user_description": "Pick members of the server",
+        "question.type.role_description": "Pick roles of the server",
+        "question.type.user_or_role_description": "Pick members and roles in one field",
+        "question.type.channel_description": "Pick channels of the server"
     }
 }
