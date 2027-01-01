@@ -1427,6 +1427,8 @@
         "answer.confirm": "Is this correct?",
         "answer.create": "Yes, create ticket",
         "answer.change": "Change",
-        "answer.files_again": "If you change something, you have to upload your files again."
+        "answer.files_again": "If you change something, you have to upload your files again.",
+        "answer.test": "Test: members see it like this, but no ticket is created.",
+        "answer.test_done": "The form works. A ticket would have been created now."
     }
 }

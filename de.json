@@ -1427,6 +1427,8 @@
         "answer.confirm": "Ist das so richtig?",
         "answer.create": "Ja, Ticket erstellen",
         "answer.change": "Ändern",
-        "answer.files_again": "Wenn du etwas änderst, musst du deine Dateien neu hochladen."
+        "answer.files_again": "Wenn du etwas änderst, musst du deine Dateien neu hochladen.",
+        "answer.test": "Test: So sehen es Mitglieder, es wird aber kein Ticket erstellt.",
+        "answer.test_done": "Das Formular funktioniert. Jetzt wäre ein Ticket erstellt worden."
     }
 }
