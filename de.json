@@ -1462,7 +1462,7 @@
         "setup.channel.no_parent": "Ohne Kategorie",
         "setup.log.title": "Log",
         "setup.log.empty": "Leer = kein Log",
-        "setup.log.new_hint": "Neue Kanäle entstehen erst am Ende des Setups. Nur Rollen, die die Tickets aller Themen sehen, sehen auch sie. Wählst du einen Kanal aus, kann jeder darin mitlesen.",
+        "setup.log.new_hint": "Neue Kanäle entstehen erst am Ende des Setups und sind nur für das Team sichtbar. Threads gehen auch. Was @everyone sehen kann, wird nicht benutzt.",
         "setup.resume.title": "Da weitermachen, wo du aufgehört hast?",
         "setup.resume.text": "Du hast das Setup auf diesem Server nicht abgeschlossen. Du warst bei Schritt {{step}} von {{total}}, **{{name}}**, {{time}}.",
         "setup.resume.continue": "Weitermachen",
@@ -1599,6 +1599,20 @@
         "report.category": "Kategorie",
         "report.helpers": "Wer dir geholfen hat",
         "report.closed_by": "Geschlossen von",
-        "report.duration": "Dauer"
+        "report.duration": "Dauer",
+        "log.public": "{{channel}} ist für @everyone sichtbar. Tickets sind privat, deshalb wird dort nichts gesendet. Nimm @everyone das Recht „Kanal ansehen“.",
+        "log.waiting": "📥 Warten aufs Senden: {{count}}. Sie kommen von selbst nach, sobald mit dem Kanal alles passt. Nach 30 Tagen werden sie gelöscht.",
+        "setup.log.same": "Leer = gleicher Kanal wie bei allen Themen",
+        "setup.log.own": "Hat ein eigenes Log",
+        "setup.transcripts.own": "Hat eigene Einstellungen",
+        "config.categoryLogReset": "Log und Transkripte wie beim Server",
+        "setup.place.own": "Hat einen eigenen Ort",
+        "setup.notifications.own": "Hat eigene Benachrichtigungen",
+        "setup.jump": "Zu einem Schritt springen",
+        "setup.jump.step": "Wohin?",
+        "setup.jump.blocked": "Hier fehlt noch etwas, bevor es weitergehen kann.",
+        "log.gone": "Der ausgewählte Kanal für Log oder Transkripte ist nicht zu finden. Er wurde gelöscht, oder ich kann ihn nicht sehen.",
+        "log.public_thread": "{{channel}} ist ein öffentlicher Thread, und @everyone kann den Kanal dazu sehen. Tickets sind privat, deshalb wird dort nichts gesendet. Nimm einen privaten Thread oder nimm @everyone das Recht „Kanal ansehen“.",
+        "log.private_thread": "{{channel}} ist ein privater Thread, aber @everyone hat dort „Threads verwalten“ und kann ihn sehen. Bis das weg ist, wird dort nichts gesendet."
     }
 }

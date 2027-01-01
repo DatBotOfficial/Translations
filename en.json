@@ -1462,7 +1462,7 @@
         "setup.channel.no_parent": "Without a category",
         "setup.log.title": "Log",
         "setup.log.empty": "Empty = no log",
-        "setup.log.new_hint": "New channels are only created at the end of the setup. Only roles that see the tickets of all topics can see them. If you choose a channel, everyone in it can read along.",
+        "setup.log.new_hint": "New channels are only created at the end of the setup, visible only to the team. Threads work as well. What @everyone can see isn't used.",
         "setup.resume.title": "Continue where you left off?",
         "setup.resume.text": "You didn't finish the setup on this server. You were at step {{step}} of {{total}}, **{{name}}**, {{time}}.",
         "setup.resume.continue": "Continue",
@@ -1599,6 +1599,20 @@
         "report.category": "Category",
         "report.helpers": "Who helped you",
         "report.closed_by": "Closed by",
-        "report.duration": "Duration"
+        "report.duration": "Duration",
+        "log.public": "{{channel}} can be seen by @everyone. Tickets are private, so nothing is sent there. Take \"View Channel\" away from @everyone.",
+        "log.waiting": "📥 Waiting to be sent: {{count}}. They follow by themselves once the channel is fine, and are dropped after 30 days.",
+        "setup.log.same": "Empty = same channel as for all topics",
+        "setup.log.own": "Has its own log",
+        "setup.transcripts.own": "Has its own settings",
+        "config.categoryLogReset": "Log and transcripts like the server",
+        "setup.place.own": "Has its own place",
+        "setup.notifications.own": "Has its own notifications",
+        "setup.jump": "Go to a step",
+        "setup.jump.step": "Where to?",
+        "setup.jump.blocked": "Something is still missing here before you can go further.",
+        "log.gone": "The chosen channel for the log or transcripts can't be found. It was deleted, or I can't see it.",
+        "log.public_thread": "{{channel}} is a public thread, and @everyone can see its channel. Tickets are private, so nothing is sent there. Use a private thread, or take \"View Channel\" away from @everyone.",
+        "log.private_thread": "{{channel}} is a private thread, but @everyone has \"Manage Threads\" there and can see it. Nothing is sent there until that is gone."
     }
 }
