@@ -1451,6 +1451,10 @@
         "preset.partner.field.link_hint": "https://...",
         "question.ids": "Change IDs",
         "question.ids_hint": "For placeholders like {{example}}. Only a-z, 0-9 and _",
-        "question.ids_invalid": "Every field needs its own ID made of a-z, 0-9 or _."
+        "question.ids_invalid": "Every field needs its own ID made of a-z, 0-9 or _.",
+        "setup.order.title": "Order",
+        "setup.order.description": "This is the order members see the topics in. Pick one and move it.",
+        "setup.order.top": "To the top",
+        "setup.order.bottom": "To the bottom"
     }
 }

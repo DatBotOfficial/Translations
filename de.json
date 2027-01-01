@@ -1451,6 +1451,10 @@
         "preset.partner.field.link_hint": "https://...",
         "question.ids": "IDs ändern",
         "question.ids_hint": "Für Platzhalter wie {{example}}. Nur a-z, 0-9 und _",
-        "question.ids_invalid": "Jedes Feld braucht eine eigene ID aus a-z, 0-9 oder _."
+        "question.ids_invalid": "Jedes Feld braucht eine eigene ID aus a-z, 0-9 oder _.",
+        "setup.order.title": "Reihenfolge",
+        "setup.order.description": "In dieser Reihenfolge sehen Mitglieder die Themen. Wähle eins aus und verschiebe es.",
+        "setup.order.top": "Ganz nach oben",
+        "setup.order.bottom": "Ganz nach unten"
     }
 }
