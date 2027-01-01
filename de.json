@@ -1249,10 +1249,9 @@
         "preset.general.text": "Hey {{user}}, schreib uns, wobei wir helfen können. Wir melden uns so schnell wie möglich.",
         "preset.report.name": "User melden",
         "preset.report.description": "Jemand hält sich nicht an die Regeln",
-        "preset.report.text": "Danke für die Meldung, {{user}}. Schick Screenshots hier rein, falls du welche hast. Wir sehen es uns an.",
+        "preset.report.text": "Danke für die Meldung, {{user}}. Falls du noch mehr Beweise hast, schick sie hier rein. Wir sehen es uns an.",
         "preset.report.field.who": "Um wen geht es?",
         "preset.report.field.what": "Was ist passiert?",
-        "preset.report.field.proof": "Link zur Nachricht oder Beweis",
         "preset.bug.name": "Bug melden",
         "preset.bug.description": "Etwas funktioniert nicht",
         "preset.bug.text": "Danke, {{user}}! Wir sehen es uns an und fragen hier nach, falls wir mehr brauchen.",
@@ -1443,6 +1442,12 @@
         "question.type.user_description": "Mitglieder vom Server auswählen",
         "question.type.role_description": "Rollen vom Server auswählen",
         "question.type.user_or_role_description": "Mitglieder und Rollen in einem Feld auswählen",
-        "question.type.channel_description": "Kanäle vom Server auswählen"
+        "question.type.channel_description": "Kanäle vom Server auswählen",
+        "preset.report.field.who_hint": "Nicht mehr da? Schreib den Namen unten rein",
+        "preset.report.field.link": "Link zur Nachricht",
+        "preset.report.field.link_hint": "Rechtsklick auf die Nachricht → Nachrichtenlink kopieren",
+        "preset.report.field.files": "Screenshots oder andere Beweise",
+        "preset.bug.field.files": "Screenshots oder Videos",
+        "preset.partner.field.link_hint": "https://..."
     }
 }

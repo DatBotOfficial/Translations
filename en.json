@@ -1249,10 +1249,9 @@
         "preset.general.text": "Hi {{user}}, tell us how we can help. We'll get back to you as soon as possible.",
         "preset.report.name": "Report a user",
         "preset.report.description": "Someone breaks the rules",
-        "preset.report.text": "Thanks for the report, {{user}}. Send screenshots here if you have any. We'll look into it.",
+        "preset.report.text": "Thanks for the report, {{user}}. If you have more proof, send it here. We'll look into it.",
         "preset.report.field.who": "Who is it about?",
         "preset.report.field.what": "What happened?",
-        "preset.report.field.proof": "Link to a message or proof",
         "preset.bug.name": "Report a bug",
         "preset.bug.description": "Something doesn't work",
         "preset.bug.text": "Thanks, {{user}}! We'll take a look and ask here if we need more.",
@@ -1443,6 +1442,12 @@
         "question.type.user_description": "Pick members of the server",
         "question.type.role_description": "Pick roles of the server",
         "question.type.user_or_role_description": "Pick members and roles in one field",
-        "question.type.channel_description": "Pick channels of the server"
+        "question.type.channel_description": "Pick channels of the server",
+        "preset.report.field.who_hint": "Already left? Write the name below",
+        "preset.report.field.link": "Link to the message",
+        "preset.report.field.link_hint": "Right-click the message → Copy Message Link",
+        "preset.report.field.files": "Screenshots or other proof",
+        "preset.bug.field.files": "Screenshots or videos",
+        "preset.partner.field.link_hint": "https://..."
     }
 }
