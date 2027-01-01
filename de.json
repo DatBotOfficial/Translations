@@ -1262,7 +1262,6 @@
         "preset.application.name": "Bewerbung",
         "preset.application.description": "Werde Teil des Teams",
         "preset.application.text": "Danke für deine Bewerbung, {{user}}. Wir lesen sie und melden uns hier.",
-        "preset.application.field.age": "Wie alt bist du?",
         "preset.application.field.experience": "Welche Erfahrung hast du?",
         "preset.application.field.why": "Warum du?",
         "preset.unban.name": "Entbannung",
@@ -1389,6 +1388,7 @@
         "question.type.channel": "Kanal",
         "question.type.checkbox": "Häkchen",
         "files.too_large": "**{{file}}** ist für mich zu groß. Schick sie bitte selbst hier rein.",
-        "files.failed": "Ich konnte **{{file}}** nicht weitergeben. Schick sie bitte selbst hier rein."
+        "files.failed": "Ich konnte **{{file}}** nicht weitergeben. Schick sie bitte selbst hier rein.",
+        "preset.general.field.topic": "Worum geht es?"
     }
 }

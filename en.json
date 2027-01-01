@@ -1262,7 +1262,6 @@
         "preset.application.name": "Application",
         "preset.application.description": "Join the team",
         "preset.application.text": "Thanks for your application, {{user}}. We'll read it and get back to you here.",
-        "preset.application.field.age": "How old are you?",
         "preset.application.field.experience": "What experience do you have?",
         "preset.application.field.why": "Why you?",
         "preset.unban.name": "Appeal",
@@ -1389,6 +1388,7 @@
         "question.type.channel": "Channel",
         "question.type.checkbox": "Checkbox",
         "files.too_large": "**{{file}}** is too large for me. Please send it here yourself.",
-        "files.failed": "I couldn't pass on **{{file}}**. Please send it here yourself."
+        "files.failed": "I couldn't pass on **{{file}}**. Please send it here yourself.",
+        "preset.general.field.topic": "What is it about?"
     }
 }
