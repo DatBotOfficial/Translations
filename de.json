@@ -1119,7 +1119,7 @@
         "hours.invalid_zone": "Diese Zeitzone kenne ich nicht. Schreib sie wie `Europe/Berlin`.",
         "setup.finish": "Alles erstellen",
         "setup.category": "Tickets",
-        "setup.done": "Fertig! Tickets können jetzt in {{channel}} erstellt werden. Mit `/ticket settings` kannst du alles ändern.",
+        "setup.done": "Fertig! Tickets können jetzt in {{channel}} erstellt werden. Mit {{command}} kannst du alles ändern.",
         "page.home.title": "Tickets",
         "page.home.description": "**Kategorien** sind, worum es in Tickets geht. **Panels** sind die Nachrichten, über die man sie erstellt. Änderungen werden sofort gespeichert.",
         "page.server.title": "Server",
