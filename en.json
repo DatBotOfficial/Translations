@@ -811,7 +811,9 @@
         "title": "Your settings",
         "description": "They apply to you on every server.",
         "tempvoice_dms.title": "Direct messages from Temp Voice",
-        "tempvoice_dms.description": "The bot messages you when something went wrong with your temp channel."
+        "tempvoice_dms.description": "The bot messages you when something went wrong with your temp channel.",
+        "save_setups.title": "Save setup progress",
+        "save_setups.description": "If you stop in the middle of a setup, you can continue there later. Only for tickets so far. Turning it off deletes what was saved."
     },
     "settings": {
         "none": "There are no extra settings unlocked for this server.",
@@ -1460,6 +1462,10 @@
         "setup.log.title": "Log and transcripts",
         "setup.log.empty": "Empty = no log",
         "setup.log.new": "Create log channel",
-        "setup.log.new_hint": "A new channel is only created at the end of the setup, and only your team sees it. If you choose a channel, everyone in it can read along."
+        "setup.log.new_hint": "A new channel is only created at the end of the setup, and only your team sees it. If you choose a channel, everyone in it can read along.",
+        "setup.resume.title": "Continue where you left off?",
+        "setup.resume.text": "You didn't finish the setup on this server. You were at step {{step}} of {{total}}, **{{name}}**, {{time}}.",
+        "setup.resume.continue": "Continue",
+        "setup.resume.restart": "Start over"
     }
 }

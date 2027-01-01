@@ -811,7 +811,9 @@
         "title": "Deine Einstellungen",
         "description": "Gelten für dich auf allen Servern.",
         "tempvoice_dms.title": "DMs von Temp Voice",
-        "tempvoice_dms.description": "Der Bot schreibt dir, wenn mit deinem Temp-Channel etwas nicht geklappt hat."
+        "tempvoice_dms.description": "Der Bot schreibt dir, wenn mit deinem Temp-Channel etwas nicht geklappt hat.",
+        "save_setups.title": "Setup-Fortschritt speichern",
+        "save_setups.description": "Brichst du ein Setup mittendrin ab, kannst du später dort weitermachen. Bisher nur für Tickets. Beim Ausschalten wird Gespeichertes gelöscht."
     },
     "settings": {
         "none": "Für diesen Server sind keine zusätzlichen Einstellungen freigeschaltet.",
@@ -1460,6 +1462,10 @@
         "setup.log.title": "Log und Transkripte",
         "setup.log.empty": "Leer = kein Log",
         "setup.log.new": "Log-Kanal erstellen",
-        "setup.log.new_hint": "Ein neuer Kanal entsteht erst am Ende des Setups, und nur dein Team sieht ihn. Wählst du einen Kanal aus, kann jeder darin mitlesen."
+        "setup.log.new_hint": "Ein neuer Kanal entsteht erst am Ende des Setups, und nur dein Team sieht ihn. Wählst du einen Kanal aus, kann jeder darin mitlesen.",
+        "setup.resume.title": "Da weitermachen, wo du aufgehört hast?",
+        "setup.resume.text": "Du hast das Setup auf diesem Server nicht abgeschlossen. Du warst bei Schritt {{step}} von {{total}}, **{{name}}**, {{time}}.",
+        "setup.resume.continue": "Weitermachen",
+        "setup.resume.restart": "Neu anfangen"
     }
 }
