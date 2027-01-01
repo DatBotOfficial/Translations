@@ -1165,7 +1165,7 @@
         "config.deleteCategory": "Löschen",
         "config.confirm": "Das kann nicht rückgängig gemacht werden.",
         "config.resetTeam": "Zurücksetzen",
-        "config.everyone_hint": "Gilt für alle im Ticket, vor allem den User. Mit **Schließen** können sie es selbst schließen, mit der **Schließanfrage** fragen sie nur danach.",
+        "config.everyone_hint": "Für den User, der das Ticket erstellt hat, und für alle, die hinzugefügt wurden. Mit **Schließen** können sie es selbst schließen, mit der **Schließanfrage** fragen sie nur danach.",
         "config.formTitle": "Titel",
         "config.message_languages": "Eigene Embeds",
         "config.message_default": "keine, der Text vom Bot wird genutzt",
@@ -1286,7 +1286,6 @@
         "level.remove": "Rolle entfernen",
         "permissions.nobody": "Noch keine Rolle kann Tickets sehen.",
         "permissions.role": "Rolle hinzufügen oder bearbeiten …",
-        "permissions.everyone": "Rechte von @everyone",
         "permissions.allowed": "Was darf {{role}}?",
         "permissions.none": "Keine Rechte",
         "permissions.blind": "So markierte Rollen können keine Tickets sehen. Dafür brauchen sie „Ansehen“ oder „Übernehmen & antworten“.",
@@ -1575,6 +1574,9 @@
         "level.support.description": "Tickets beantworten, verwalten und schließen",
         "level.lead.description": "Auch Tickets löschen und User blockieren",
         "level.admin.description": "Alles, auch was später dazukommt",
-        "level.remove.description": "Die Rolle sieht keine Tickets mehr"
+        "level.remove.description": "Die Rolle sieht keine Tickets mehr",
+        "permissions.creator": "Ticket-Ersteller",
+        "permissions.creator.edit": "Rechte vom Ticket-Ersteller",
+        "permissions.creator.allowed": "Was darf der Ticket-Ersteller?"
     }
 }

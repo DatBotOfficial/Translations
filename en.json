@@ -1165,7 +1165,7 @@
         "config.deleteCategory": "Delete",
         "config.confirm": "This can't be undone.",
         "config.resetTeam": "Reset",
-        "config.everyone_hint": "Applies to everyone who is in the ticket, above all the user. With **Close** they can close it themselves, with **Close request** they only ask for it.",
+        "config.everyone_hint": "For whoever created the ticket, and for users who were added to it. With **Close** they can close it themselves, with **Close request** they only ask for it.",
         "config.formTitle": "Title",
         "config.message_languages": "Own embeds",
         "config.message_default": "none, the bot's text is used",
@@ -1286,7 +1286,6 @@
         "level.remove": "Remove role",
         "permissions.nobody": "No role can see tickets yet.",
         "permissions.role": "Add or edit a role …",
-        "permissions.everyone": "Permissions of @everyone",
         "permissions.allowed": "What may {{role}} do?",
         "permissions.none": "No permissions",
         "permissions.blind": "Roles marked like this can't see any tickets. They need \"View\" or \"Claim & answer\" for that.",
@@ -1575,6 +1574,9 @@
         "level.support.description": "Answer, manage and close tickets",
         "level.lead.description": "Also delete tickets and block users",
         "level.admin.description": "Everything, including what is added later",
-        "level.remove.description": "The role no longer sees tickets"
+        "level.remove.description": "The role no longer sees tickets",
+        "permissions.creator": "Ticket creator",
+        "permissions.creator.edit": "Permissions of the ticket creator",
+        "permissions.creator.allowed": "What may the ticket creator do?"
     }
 }
