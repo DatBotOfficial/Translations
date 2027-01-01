@@ -1613,6 +1613,11 @@
         "setup.jump.blocked": "Something is still missing here before you can go further.",
         "log.gone": "The chosen channel for the log or transcripts can't be found. It was deleted, or I can't see it.",
         "log.public_thread": "{{channel}} is a public thread, and @everyone can see its channel. Tickets are private, so nothing is sent there. Use a private thread, or take \"View Channel\" away from @everyone.",
-        "log.private_thread": "{{channel}} is a private thread, but @everyone has \"Manage Threads\" there and can see it. Nothing is sent there until that is gone."
+        "log.private_thread": "{{channel}} is a private thread, but @everyone has \"Manage Threads\" there and can see it. Nothing is sent there until that is gone.",
+        "config.extraChannel": "Extra channel",
+        "config.extraChannel.description": "New tickets are announced here as well, with pings of its own.",
+        "config.extraChannel.none": "Empty = no extra channel",
+        "config.extraRoles": "Pings in the extra channel",
+        "config.extraRoles.description": "Only these roles are mentioned there. Empty = no role."
     }
 }

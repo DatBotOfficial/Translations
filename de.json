@@ -1613,6 +1613,11 @@
         "setup.jump.blocked": "Hier fehlt noch etwas, bevor es weitergehen kann.",
         "log.gone": "Der ausgewählte Kanal für Log oder Transkripte ist nicht zu finden. Er wurde gelöscht, oder ich kann ihn nicht sehen.",
         "log.public_thread": "{{channel}} ist ein öffentlicher Thread, und @everyone kann den Kanal dazu sehen. Tickets sind privat, deshalb wird dort nichts gesendet. Nimm einen privaten Thread oder nimm @everyone das Recht „Kanal ansehen“.",
-        "log.private_thread": "{{channel}} ist ein privater Thread, aber @everyone hat dort „Threads verwalten“ und kann ihn sehen. Bis das weg ist, wird dort nichts gesendet."
+        "log.private_thread": "{{channel}} ist ein privater Thread, aber @everyone hat dort „Threads verwalten“ und kann ihn sehen. Bis das weg ist, wird dort nichts gesendet.",
+        "config.extraChannel": "Extra-Kanal",
+        "config.extraChannel.description": "Neue Tickets werden zusätzlich hier gemeldet, mit eigenen Pings.",
+        "config.extraChannel.none": "Leer = kein Extra-Kanal",
+        "config.extraRoles": "Pings im Extra-Kanal",
+        "config.extraRoles.description": "Nur diese Rollen werden dort erwähnt. Leer = keine Rolle."
     }
 }
