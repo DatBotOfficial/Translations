@@ -1317,8 +1317,8 @@
         "setup.message.own": "Eigene Nachricht",
         "setup.message.preview": "Vorschau",
         "setup.message.text": "Text ändern",
-        "setup.message.creator": "Mehr Gestaltung: Embed Creator",
-        "setup.message.creator.description": "Für Bilder, Farben und Felder. 1. Öffnen. 2. Nachricht gestalten. 3. Hier auf „Übernehmen“ klicken. Speichern musst du nur, wenn du sie woanders wieder brauchst.",
+        "setup.message.creator": "Embed Creator",
+        "setup.message.creator.description": "Für Text, Bilder, Farben und Felder. 1. Öffnen. 2. Nachricht gestalten. 3. Hier auf „Übernehmen“ klicken. Speichern musst du nur, wenn du sie woanders wieder brauchst.",
         "setup.message.open": "Embed Creator öffnen",
         "setup.message.take": "Übernehmen",
         "setup.message.saved": "Oder ein gespeichertes Embed nutzen …",
@@ -1468,7 +1468,7 @@
         "setup.resume.continue": "Weitermachen",
         "setup.resume.restart": "Neu anfangen",
         "setup.message.answers": "Antworten aus dem Formular",
-        "setup.message.answers_hint": "Sie stehen schon unten in der Nachricht. Du kannst sie auch im Text benutzen, zum Beispiel {{example}}. Im Embed Creator kannst du sie verschieben oder entfernen.",
+        "setup.message.answers_hint": "Sie stehen schon unten in der Nachricht. Du kannst sie auch im Text benutzen, zum Beispiel {{example}}.",
         "config.answers_hint": "Benutzt deine Nachricht keine davon, hängt der Bot alle unten an. Schreibst du zum Beispiel {{example}} hinein, stehen nur die da, die du benutzt.",
         "setup.message.no_answers": "Dieses Thema hat keine Fragen. Fügst du welche hinzu, stehen die Antworten in der Nachricht.",
         "question.example": "Hier steht die Antwort",
@@ -1529,6 +1529,8 @@
         "template.futuristic.ticket_title": "◈ TICKET #{{number}} // {{category}}",
         "template.futuristic.ticket_text": "```\n> Kanal geöffnet\n> Zugriff: privat\n> Daten empfangen\n> Team wird gerufen_\n```\n▸ **User:** {{user}}\n▸ **Status:** wartet auf das Team\n\n-# ⟁ Weitere Daten können hier jederzeit übermittelt werden.",
         "template.gaming.ticket_title": "🎮 Quest #{{number}}: {{category}}",
-        "template.gaming.ticket_text": "{{user}} hat eine neue Quest gestartet!\n\n🛡️ **Party:** Unser Support stößt gleich dazu\n🎒 **Inventar:** Leg Screenshots und Details hier rein\n🏆 **Ziel:** Problem gelöst"
+        "template.gaming.ticket_text": "{{user}} hat eine neue Quest gestartet!\n\n🛡️ **Party:** Unser Support stößt gleich dazu\n🎒 **Inventar:** Leg Screenshots und Details hier rein\n🏆 **Ziel:** Problem gelöst",
+        "setup.message.no_editor": "Für Components V2 gibt es noch keinen Editor. Titel und Text kannst du ändern, der Rest kommt aus der Vorlage.",
+        "setup.message.answers_creator": "Im Embed Creator kannst du sie verschieben oder entfernen."
     }
 }
