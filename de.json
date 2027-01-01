@@ -1638,6 +1638,22 @@
         "setup.log.split.one": "Alles zusammen",
         "setup.log.split.one.description": "Ein Thread für alle Tickets",
         "setup.log.split.each": "Für jedes Ticket eigen",
-        "setup.log.split.each.description": "Jedes Ticket bekommt seinen eigenen Thread"
+        "setup.log.split.each.description": "Jedes Ticket bekommt seinen eigenen Thread",
+        "setup.summary.tickets": "Tickets",
+        "setup.summary.team": "Team",
+        "setup.summary.log": "Log",
+        "setup.summary.channel": "Kanal",
+        "setup.summary.look": "Aussehen",
+        "setup.summary.message": "Nachricht",
+        "setup.summary.topics": "Themen",
+        "setup.summary.place": "Öffnen sich in",
+        "setup.summary.first_message": "Erste Nachricht",
+        "setup.summary.features": "Funktionen",
+        "setup.summary.roles": "Rollen",
+        "setup.summary.pings": "Pings",
+        "setup.summary.extra": "Extra-Kanal",
+        "setup.summary.transcripts": "Transkripte",
+        "setup.summary.automatic": "Automatisch",
+        "setup.summary.log_title": "Log und Transkripte"
     }
 }
