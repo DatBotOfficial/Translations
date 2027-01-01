@@ -1165,7 +1165,7 @@
         "config.deleteCategory": "Löschen",
         "config.confirm": "Das kann nicht rückgängig gemacht werden.",
         "config.resetTeam": "Zurücksetzen",
-        "config.everyone_hint": "Gilt für alle im Ticket, vor allem den User. Mit **Schließen** können User ihre Tickets selbst schließen. Mit **Ansehen** oder **Support** sieht sie der ganze Server!",
+        "config.everyone_hint": "Gilt für alle im Ticket, vor allem den User. Mit **Schließen** können sie es selbst schließen, mit der **Schließanfrage** fragen sie nur danach.",
         "config.formTitle": "Titel",
         "config.message_languages": "Eigene Embeds",
         "config.message_default": "keine, der Text vom Bot wird genutzt",
