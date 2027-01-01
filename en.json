@@ -1496,7 +1496,7 @@
         "preset.report.field.files": "Screenshots or other proof",
         "preset.bug.field.files": "Screenshots or videos",
         "preset.partner.field.link_hint": "https://...",
-        "question.ids": "Change IDs",
+        "question.ids": "Change ID",
         "question.ids_hint": "For placeholders like {{example}}. Only a-z, 0-9 and _",
         "question.ids_invalid": "Every field needs its own ID made of a-z, 0-9 or _.",
         "setup.order.title": "Order",
