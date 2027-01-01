@@ -1462,7 +1462,7 @@
         "setup.log.title": "Log and transcripts",
         "setup.log.empty": "Empty = no log",
         "setup.log.new": "Create log channel",
-        "setup.log.new_hint": "A new channel is only created at the end of the setup, and only your team sees it. If you choose a channel, everyone in it can read along.",
+        "setup.log.new_hint": "A new channel is only created at the end of the setup. Only roles that see the tickets of all topics can see it. If you choose a channel, everyone in it can read along.",
         "setup.resume.title": "Continue where you left off?",
         "setup.resume.text": "You didn't finish the setup on this server. You were at step {{step}} of {{total}}, **{{name}}**, {{time}}.",
         "setup.resume.continue": "Continue",
@@ -1532,6 +1532,13 @@
         "template.gaming.ticket_text": "{{user}} has started a new quest!\n\n🛡️ **Party:** our support team joins soon\n🎒 **Inventory:** put screenshots and details in here\n🏆 **Goal:** problem solved",
         "setup.message.no_editor": "There is no editor for Components V2 yet. You can change the title and the text, the rest comes from the template.",
         "setup.message.answers_creator": "In the embed creator you can move or remove them.",
-        "templates.language": "Language"
+        "templates.language": "Language",
+        "permissions.allowed.everyone": "Tick what every member may do in their ticket. Saved right away. To get back to a role, choose one above.",
+        "setup.team.topic": "For which topics?",
+        "setup.team.topic.description": "Start with all topics. If one needs another team, choose it here and change only that one.",
+        "setup.team.all": "All topics",
+        "setup.team.own": "Has its own permissions",
+        "setup.team.same": "Same as all topics",
+        "setup.team.reset": "Same as all topics again"
     }
 }

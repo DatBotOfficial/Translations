@@ -1462,7 +1462,7 @@
         "setup.log.title": "Log und Transkripte",
         "setup.log.empty": "Leer = kein Log",
         "setup.log.new": "Log-Kanal erstellen",
-        "setup.log.new_hint": "Ein neuer Kanal entsteht erst am Ende des Setups, und nur dein Team sieht ihn. Wählst du einen Kanal aus, kann jeder darin mitlesen.",
+        "setup.log.new_hint": "Ein neuer Kanal entsteht erst am Ende des Setups. Nur Rollen, die die Tickets aller Themen sehen, sehen auch ihn. Wählst du einen Kanal aus, kann jeder darin mitlesen.",
         "setup.resume.title": "Da weitermachen, wo du aufgehört hast?",
         "setup.resume.text": "Du hast das Setup auf diesem Server nicht abgeschlossen. Du warst bei Schritt {{step}} von {{total}}, **{{name}}**, {{time}}.",
         "setup.resume.continue": "Weitermachen",
@@ -1532,6 +1532,13 @@
         "template.gaming.ticket_text": "{{user}} hat eine neue Quest gestartet!\n\n🛡️ **Party:** Unser Support stößt gleich dazu\n🎒 **Inventar:** Leg Screenshots und Details hier rein\n🏆 **Ziel:** Problem gelöst",
         "setup.message.no_editor": "Für Components V2 gibt es noch keinen Editor. Titel und Text kannst du ändern, der Rest kommt aus der Vorlage.",
         "setup.message.answers_creator": "Im Embed Creator kannst du sie verschieben oder entfernen.",
-        "templates.language": "Sprache"
+        "templates.language": "Sprache",
+        "permissions.allowed.everyone": "Hake an, was jedes Mitglied in seinem Ticket darf. Wird sofort gespeichert. Zurück zu einer Rolle kommst du, indem du oben eine auswählst.",
+        "setup.team.topic": "Für welche Themen?",
+        "setup.team.topic.description": "Fang mit allen Themen an. Braucht eins ein anderes Team, wähle es hier aus und ändere nur dieses.",
+        "setup.team.all": "Alle Themen",
+        "setup.team.own": "Hat eigene Rechte",
+        "setup.team.same": "Wie bei allen Themen",
+        "setup.team.reset": "Wieder wie bei allen Themen"
     }
 }
