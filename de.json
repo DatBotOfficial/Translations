@@ -1423,6 +1423,10 @@
         "answer.number": "Bitte eine Zahl eingeben",
         "answer.link": "Bitte einen vollständigen Link eingeben, der mit https:// anfängt",
         "answer.past": "Darf nicht in der Zukunft liegen",
-        "answer.future": "Darf nicht in der Vergangenheit liegen"
+        "answer.future": "Darf nicht in der Vergangenheit liegen",
+        "answer.confirm": "Ist das so richtig?",
+        "answer.create": "Ja, Ticket erstellen",
+        "answer.change": "Ändern",
+        "answer.files_again": "Wenn du etwas änderst, musst du deine Dateien neu hochladen."
     }
 }
