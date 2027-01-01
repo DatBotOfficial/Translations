@@ -807,13 +807,17 @@
     },
     "user_settings": {
         "ticket_dms.title": "Direct messages from tickets",
-        "ticket_dms.description": "The bot messages you about your tickets: reminders, the transcript and the option to leave feedback.",
+        "ticket_dms.description": "The bot messages you about your tickets: reminders and the option to leave feedback.",
         "title": "Your settings",
         "description": "They apply to you on every server.",
         "tempvoice_dms.title": "Direct messages from Temp Voice",
         "tempvoice_dms.description": "The bot messages you when something went wrong with your temp channel.",
         "save_setups.title": "Save setup progress",
-        "save_setups.description": "If you stop in the middle of a setup, you can continue there later. Only for tickets so far. Turning it off deletes what was saved."
+        "save_setups.description": "If you stop in the middle of a setup, you can continue there later. Only for tickets so far. Turning it off deletes what was saved.",
+        "ticket_transcripts.title": "Ticket transcripts",
+        "ticket_transcripts.description": "When your ticket is deleted, you get the conversation as a file, if the server offers that. Works even with the direct messages above turned off.",
+        "ticket_reports.title": "Ticket reports",
+        "ticket_reports.description": "When your ticket is closed, you get a summary: who helped you, the category, the reason and how long it took. Works even with the direct messages above turned off."
     },
     "settings": {
         "none": "There are no extra settings unlocked for this server.",
@@ -1589,6 +1593,12 @@
         "transcripts.to_user.description": "By DM, without what was written after closing",
         "delete.saved": "The transcript is saved first.",
         "delete.unsaved": "⚠️ No transcript is saved, so the conversation is gone afterwards.",
-        "farewell.attached": "The transcript is attached."
+        "farewell.attached": "The transcript is attached.",
+        "report.title": "Report for ticket #{{number}}",
+        "report.server": "Server",
+        "report.category": "Category",
+        "report.helpers": "Who helped you",
+        "report.closed_by": "Closed by",
+        "report.duration": "Duration"
     }
 }

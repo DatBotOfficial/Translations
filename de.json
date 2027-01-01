@@ -807,13 +807,17 @@
     },
     "user_settings": {
         "ticket_dms.title": "Direktnachrichten von Tickets",
-        "ticket_dms.description": "Der Bot schreibt dir zu deinen Tickets: Erinnerungen, das Transkript und die Möglichkeit für Feedback.",
+        "ticket_dms.description": "Der Bot schreibt dir zu deinen Tickets: Erinnerungen und die Möglichkeit für Feedback.",
         "title": "Deine Einstellungen",
         "description": "Gelten für dich auf allen Servern.",
         "tempvoice_dms.title": "DMs von Temp Voice",
         "tempvoice_dms.description": "Der Bot schreibt dir, wenn mit deinem Temp-Channel etwas nicht geklappt hat.",
         "save_setups.title": "Setup-Fortschritt speichern",
-        "save_setups.description": "Brichst du ein Setup mittendrin ab, kannst du später dort weitermachen. Bisher nur für Tickets. Beim Ausschalten wird Gespeichertes gelöscht."
+        "save_setups.description": "Brichst du ein Setup mittendrin ab, kannst du später dort weitermachen. Bisher nur für Tickets. Beim Ausschalten wird Gespeichertes gelöscht.",
+        "ticket_transcripts.title": "Transkripte von Tickets",
+        "ticket_transcripts.description": "Wird dein Ticket gelöscht, bekommst du das Gespräch als Datei, wenn der Server das anbietet. Geht auch, wenn die Direktnachrichten darüber aus sind.",
+        "ticket_reports.title": "Ticket-Berichte",
+        "ticket_reports.description": "Wird dein Ticket geschlossen, bekommst du eine Übersicht: wer dir geholfen hat, Kategorie, Grund und Dauer. Geht auch, wenn die Direktnachrichten darüber aus sind."
     },
     "settings": {
         "none": "Für diesen Server sind keine zusätzlichen Einstellungen freigeschaltet.",
@@ -1589,6 +1593,12 @@
         "transcripts.to_user.description": "Per DM, ohne das, was nach dem Schließen geschrieben wurde",
         "delete.saved": "Vorher wird das Transkript gespeichert.",
         "delete.unsaved": "⚠️ Es wird kein Transkript gespeichert, das Gespräch ist danach also weg.",
-        "farewell.attached": "Das Transkript hängt an."
+        "farewell.attached": "Das Transkript hängt an.",
+        "report.title": "Bericht zu Ticket #{{number}}",
+        "report.server": "Server",
+        "report.category": "Kategorie",
+        "report.helpers": "Wer dir geholfen hat",
+        "report.closed_by": "Geschlossen von",
+        "report.duration": "Dauer"
     }
 }
