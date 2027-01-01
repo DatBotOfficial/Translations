@@ -1326,7 +1326,7 @@
         "setup.message.hint_ticket": "The bot replaces: `{{user}}` with a mention of the user, `{{number}}` with the ticket number, `{{category}}` with the topic.",
         "setup.team.title": "Team and permissions",
         "setup.team.description": "Who sees tickets, and what may each role do? Administrators can always do everything.",
-        "setup.team.missing": "At least one role needs \"Claim & answer\".",
+        "setup.team.missing": "At least one role needs \"{{permission}}\".",
         "setup.notifications.title": "Notifications",
         "setup.notifications.description": "Who finds out about a new ticket? All of this is optional.",
         "setup.notifications.roles": "These roles are mentioned for every new ticket.",
@@ -1553,7 +1553,7 @@
         "setup.log.transcripts_in_log": "Empty = in the log channel",
         "setup.log.no_transcripts": "Empty = no transcripts",
         "setup.features.title": "Features",
-        "setup.features.description": "What should tickets be able to do? What is ticked in the menu is on. The choice fits most servers already.",
+        "setup.features.description": "What should tickets be able to do? The choice already fits most servers.",
         "option.claiming": "Claiming",
         "option.claiming.description": "Staff can claim tickets, so everyone knows who takes care of them",
         "option.close_requests": "Close requests",
@@ -1568,6 +1568,10 @@
         "history.title": "User history",
         "history.count": "earlier tickets: {{count}}",
         "history.none": "No earlier tickets.",
-        "history.rating": "{{stars}} on average from the team ({{count}})"
+        "history.rating": "{{stars}} on average from the team ({{count}})",
+        "setup.features.topic.description": "Start with all topics. If one should work differently, choose it here and change only that one.",
+        "setup.features.own": "Has its own features",
+        "permission.answer": "Answer",
+        "permission.answer.description": "Write in tickets, open voice channels"
     }
 }

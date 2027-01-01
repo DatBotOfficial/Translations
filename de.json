@@ -1326,7 +1326,7 @@
         "setup.message.hint_ticket": "Der Bot ersetzt: `{{user}}` durch eine Erwähnung des Users, `{{number}}` durch die Ticketnummer, `{{category}}` durch das Thema.",
         "setup.team.title": "Team und Rechte",
         "setup.team.description": "Wer sieht Tickets, und was darf jede Rolle? Administratoren dürfen immer alles.",
-        "setup.team.missing": "Mindestens eine Rolle braucht „Übernehmen & antworten“.",
+        "setup.team.missing": "Mindestens eine Rolle braucht „{{permission}}“.",
         "setup.notifications.title": "Benachrichtigungen",
         "setup.notifications.description": "Wer erfährt von neuen Tickets? Alles hier ist optional.",
         "setup.notifications.roles": "Diese Rollen werden bei jedem neuen Ticket erwähnt.",
@@ -1553,7 +1553,7 @@
         "setup.log.transcripts_in_log": "Leer = im Log-Kanal",
         "setup.log.no_transcripts": "Leer = keine Transkripte",
         "setup.features.title": "Funktionen",
-        "setup.features.description": "Was sollen Tickets können? Was im Menü angehakt ist, ist an. Die Auswahl passt so schon für die meisten Server.",
+        "setup.features.description": "Was sollen Tickets können? Die Auswahl passt so schon für die meisten Server.",
         "option.claiming": "Claimen",
         "option.claiming.description": "Das Team kann Tickets übernehmen, so weiß jeder, wer sich kümmert",
         "option.close_requests": "Schließanfragen",
@@ -1568,6 +1568,10 @@
         "history.title": "User-Verlauf",
         "history.count": "frühere Tickets: {{count}}",
         "history.none": "Keine früheren Tickets.",
-        "history.rating": "{{stars}} im Schnitt vom Team ({{count}})"
+        "history.rating": "{{stars}} im Schnitt vom Team ({{count}})",
+        "setup.features.topic.description": "Fang mit allen Themen an. Soll eins anders funktionieren, wähle es hier aus und ändere nur dieses.",
+        "setup.features.own": "Hat eigene Funktionen",
+        "permission.answer": "Antworten",
+        "permission.answer.description": "In Tickets schreiben, Sprachkanal öffnen"
     }
 }
