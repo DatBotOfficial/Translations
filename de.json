@@ -1289,7 +1289,7 @@
         "permissions.everyone": "Rechte von @everyone",
         "permissions.allowed": "Was darf {{role}}?",
         "permissions.none": "Keine Rechte",
-        "permissions.blind": "Diese Rolle kann keine Tickets sehen. Dafür braucht sie „Ansehen“ oder „Übernehmen & antworten“.",
+        "permissions.blind": "So markierte Rollen können keine Tickets sehen. Dafür brauchen sie „Ansehen“ oder „Übernehmen & antworten“.",
         "setup.title": "Setup",
         "setup.welcome.title": "Ticket-Setup",
         "setup.welcome.description": "Mitglieder klicken auf eine Nachricht, der Bot öffnet ein privates Ticket, dein Team antwortet. Hier richtest du das Schritt für Schritt ein. Erstellt wird erst im letzten Schritt etwas.",
@@ -1569,6 +1569,12 @@
         "permission.answer": "Antworten",
         "permission.answer.description": "In Tickets schreiben, Sprachkanal öffnen",
         "permissions.edit": "Einzelne Rechte",
-        "permissions.done": "Fertig"
+        "permissions.level": "Stufe",
+        "permissions.edit.description": "Was unten angehakt ist",
+        "level.read.description": "Tickets nur ansehen",
+        "level.support.description": "Tickets beantworten, verwalten und schließen",
+        "level.lead.description": "Auch Tickets löschen und User blockieren",
+        "level.admin.description": "Alles, auch was später dazukommt",
+        "level.remove.description": "Die Rolle sieht keine Tickets mehr"
     }
 }

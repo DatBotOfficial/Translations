@@ -1289,7 +1289,7 @@
         "permissions.everyone": "Permissions of @everyone",
         "permissions.allowed": "What may {{role}} do?",
         "permissions.none": "No permissions",
-        "permissions.blind": "This role can't see tickets. It needs \"View\" or \"Claim & answer\" for that.",
+        "permissions.blind": "Roles marked like this can't see any tickets. They need \"View\" or \"Claim & answer\" for that.",
         "setup.title": "Setup",
         "setup.welcome.title": "Ticket setup",
         "setup.welcome.description": "Members click on a message, the bot opens a private ticket, your team answers. This wizard sets it up step by step. Nothing is created before the last step.",
@@ -1569,6 +1569,12 @@
         "permission.answer": "Answer",
         "permission.answer.description": "Write in tickets, open voice channels",
         "permissions.edit": "Single permissions",
-        "permissions.done": "Done"
+        "permissions.level": "Level",
+        "permissions.edit.description": "What is ticked below",
+        "level.read.description": "Only see tickets",
+        "level.support.description": "Answer, manage and close tickets",
+        "level.lead.description": "Also delete tickets and block users",
+        "level.admin.description": "Everything, including what is added later",
+        "level.remove.description": "The role no longer sees tickets"
     }
 }
