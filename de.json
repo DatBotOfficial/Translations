@@ -1074,7 +1074,6 @@
         "hours.strict_hint": "Sonst erfahren User nur, dass es länger dauern kann.",
         "hours.invalid": "Ich konnte die Zeiten nicht lesen. Schreib sie wie `Mo-Fr 09:00-18:00`, eine pro Zeile.",
         "hours.invalid_zone": "Diese Zeitzone kenne ich nicht. Schreib sie wie `Europe/Berlin`.",
-        "setup.log": "Log und Transkripte",
         "setup.finish": "Alles erstellen",
         "setup.category": "Tickets",
         "setup.done": "Fertig! Tickets können jetzt in {{channel}} erstellt werden. Mit `/ticket settings` kannst du alles ändern.",
@@ -1330,7 +1329,7 @@
         "setup.notifications.description": "Wer erfährt von neuen Tickets? Alles hier ist optional.",
         "setup.notifications.roles": "Diese Rollen werden in jedem neuen Ticket erwähnt.",
         "setup.notifications.duty": "Im Dienst ist, wer `/ticket duty` benutzt hat.",
-        "setup.log.description": "Ein privater Kanal, in dem der Bot alles festhält und abgeschlossene Gespräche speichert.",
+        "setup.log.description": "In einem Kanal deiner Wahl hält der Bot fest, was mit Tickets passiert, und speichert abgeschlossene Gespräche. Das ist optional.",
         "setup.summary.title": "Alles richtig?",
         "setup.summary.description": "Mit dem Button unten erstellt der Bot das alles.",
         "setup.summary.new": "Erstellt der Bot",
@@ -1457,6 +1456,10 @@
         "setup.order.top": "Ganz nach oben",
         "setup.order.bottom": "Ganz nach unten",
         "setup.channel.new_parent": "Neue Kategorie erstellen",
-        "setup.channel.no_parent": "Ohne Kategorie"
+        "setup.channel.no_parent": "Ohne Kategorie",
+        "setup.log.title": "Log und Transkripte",
+        "setup.log.empty": "Leer = kein Log",
+        "setup.log.new": "Log-Kanal erstellen",
+        "setup.log.new_hint": "Ein neuer Kanal entsteht erst am Ende des Setups, und nur dein Team sieht ihn. Wählst du einen Kanal aus, kann jeder darin mitlesen."
     }
 }
