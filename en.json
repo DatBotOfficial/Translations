@@ -1175,7 +1175,7 @@
         "config.embed_own": "One of your embeds",
         "config.embed_reference": "Or an ID or message link",
         "config.embed_reference_hint": "The embed is copied from there.",
-        "config.placeholders_ticket": "Placeholders: `{{user}}` `{{user_name}}` `{{server}}` `{{category}}` `{{number}}` `{{language}}` `{{modal[ID]}}` `{{open_tickets}}` `{{on_duty}}` `{{response_time}}`",
+        "config.placeholders_ticket": "Placeholders: `{{user}}` `{{user_name}}` `{{server}}` `{{category}}` `{{number}}` `{{language}}` `{{open_tickets}}` `{{on_duty}}` `{{response_time}}`",
         "config.placeholders_panel": "Placeholders: `{{server}}` `{{open_tickets}}` `{{waiting_tickets}}` `{{on_duty}}` `{{response_time}}` `{{support_open}}`",
         "config.add_requirement": "Add a requirement …",
         "config.remove_requirement": "Remove a requirement …",
@@ -1311,7 +1311,7 @@
         "setup.panel_message.title": "Message in the channel",
         "setup.panel_message.description": "Members see this message and create tickets from it. There already is a text. Happy with it? Just continue.",
         "setup.ticket_message.title": "Message in the ticket",
-        "setup.ticket_message.description": "The bot writes this first in every new ticket. Each topic already has its own text. An own one applies to all topics.",
+        "setup.ticket_message.description": "This is the first thing the bot writes in a new ticket. Each topic has its own message, with the answers from its form already in it. Happy with it? Just continue.",
         "setup.message.current": "In use",
         "setup.message.default": "Text from the bot",
         "setup.message.own": "Own message",
@@ -1466,6 +1466,11 @@
         "setup.resume.title": "Continue where you left off?",
         "setup.resume.text": "You didn't finish the setup on this server. You were at step {{step}} of {{total}}, **{{name}}**, {{time}}.",
         "setup.resume.continue": "Continue",
-        "setup.resume.restart": "Start over"
+        "setup.resume.restart": "Start over",
+        "setup.message.answers": "Answers from the form",
+        "setup.message.answers_hint": "They are already at the end of the message. You can also use them in your text, for example {{example}}. In the embed creator you can move or remove them.",
+        "config.answers_hint": "If your message uses none of them, the bot adds all of them at the end. If you write {{example}} or another one into it, only those you use are shown.",
+        "setup.message.no_answers": "This topic has no questions. If you add some, their answers show up in the message.",
+        "question.example": "This is where the answer goes"
     }
 }

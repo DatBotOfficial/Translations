@@ -1175,7 +1175,7 @@
         "config.embed_own": "Eins deiner Embeds",
         "config.embed_reference": "Oder eine ID oder ein Nachrichtenlink",
         "config.embed_reference_hint": "Das Embed wird von dort kopiert.",
-        "config.placeholders_ticket": "Platzhalter: `{{user}}` `{{user_name}}` `{{server}}` `{{category}}` `{{number}}` `{{language}}` `{{modal[ID]}}` `{{open_tickets}}` `{{on_duty}}` `{{response_time}}`",
+        "config.placeholders_ticket": "Platzhalter: `{{user}}` `{{user_name}}` `{{server}}` `{{category}}` `{{number}}` `{{language}}` `{{open_tickets}}` `{{on_duty}}` `{{response_time}}`",
         "config.placeholders_panel": "Platzhalter: `{{server}}` `{{open_tickets}}` `{{waiting_tickets}}` `{{on_duty}}` `{{response_time}}` `{{support_open}}`",
         "config.add_requirement": "Anforderung hinzufügen …",
         "config.remove_requirement": "Anforderung entfernen …",
@@ -1311,7 +1311,7 @@
         "setup.panel_message.title": "Nachricht im Kanal",
         "setup.panel_message.description": "Diese Nachricht sehen Mitglieder und erstellen darüber Tickets. Ein Text ist schon da. Passt er? Dann einfach weiter.",
         "setup.ticket_message.title": "Nachricht im Ticket",
-        "setup.ticket_message.description": "Das schreibt der Bot als Erstes in jedes neue Ticket. Jedes Thema hat schon einen eigenen Text. Ein eigener gilt für alle Themen.",
+        "setup.ticket_message.description": "Das schreibt der Bot als Erstes in ein neues Ticket. Jedes Thema hat seine eigene Nachricht, die Antworten aus dem Formular stehen schon drin. Passt alles? Dann einfach weiter.",
         "setup.message.current": "Wird genutzt",
         "setup.message.default": "Text vom Bot",
         "setup.message.own": "Eigene Nachricht",
@@ -1466,6 +1466,11 @@
         "setup.resume.title": "Da weitermachen, wo du aufgehört hast?",
         "setup.resume.text": "Du hast das Setup auf diesem Server nicht abgeschlossen. Du warst bei Schritt {{step}} von {{total}}, **{{name}}**, {{time}}.",
         "setup.resume.continue": "Weitermachen",
-        "setup.resume.restart": "Neu anfangen"
+        "setup.resume.restart": "Neu anfangen",
+        "setup.message.answers": "Antworten aus dem Formular",
+        "setup.message.answers_hint": "Sie stehen schon unten in der Nachricht. Du kannst sie auch im Text benutzen, zum Beispiel {{example}}. Im Embed Creator kannst du sie verschieben oder entfernen.",
+        "config.answers_hint": "Benutzt deine Nachricht keine davon, hängt der Bot alle unten an. Schreibst du zum Beispiel {{example}} hinein, stehen nur die da, die du benutzt.",
+        "setup.message.no_answers": "Dieses Thema hat keine Fragen. Fügst du welche hinzu, stehen die Antworten in der Nachricht.",
+        "question.example": "Hier steht die Antwort"
     }
 }
