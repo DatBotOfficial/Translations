@@ -1531,6 +1531,7 @@
         "template.gaming.ticket_title": "🎮 Quest #{{number}}: {{category}}",
         "template.gaming.ticket_text": "{{user}} has started a new quest!\n\n🛡️ **Party:** our support team joins soon\n🎒 **Inventory:** put screenshots and details in here\n🏆 **Goal:** problem solved",
         "setup.message.no_editor": "There is no editor for Components V2 yet. You can change the title and the text, the rest comes from the template.",
-        "setup.message.answers_creator": "In the embed creator you can move or remove them."
+        "setup.message.answers_creator": "In the embed creator you can move or remove them.",
+        "templates.language": "Language"
     }
 }
