@@ -1750,6 +1750,21 @@
         "setup.name.choose": "Namen festlegen",
         "setup.name.change": "Namen ändern",
         "setup.name.missing": "Gib dem Panel zuerst einen Namen. Das machst du in Schritt 1.",
-        "setup.summary.name": "Name"
+        "setup.summary.name": "Name",
+        "page.reset.title": "Alles zurücksetzen",
+        "page.reset.description": "Löscht das komplette Ticket-System dieses Servers, als wäre es nie eingerichtet worden.",
+        "config.reset.details": "**Gelöscht werden:** alle Einstellungen, Kategorien, Panels und ihre Nachrichten, die Daten aller Tickets, Statistiken, Bewertungen, Sperren, Dienstzeiten, Erinnerungen und noch wartende Logs und Transkripte.\n**Es bleiben:** Log- und Transkript-Kanäle mit ihrem Inhalt, Discord-Kategorien und Rollen. Über die Ticket-Kanäle entscheidest du im nächsten Schritt.",
+        "config.resetAll": "Alles zurücksetzen",
+        "config.resetFinal": "Ja, endgültig alles löschen",
+        "config.reset.sure": "Bist du dir wirklich sicher?",
+        "config.reset.sure_keep": "Das komplette Ticket-System wird gelöscht. Die Ticket-Kanäle bleiben, aber ihre Buttons gehen nicht mehr. Das kann nicht rückgängig gemacht werden.",
+        "config.reset.sure_delete": "Das komplette Ticket-System **und alle Ticket-Kanäle** werden gelöscht, ohne Transkripte zu speichern. Das kann nicht rückgängig gemacht werden.",
+        "config.reset.channels": "Was ist mit den Ticket-Kanälen?",
+        "config.reset.keep": "Behalten",
+        "config.reset.keep.description": "Du kannst sie weiter lesen, aber ihre Buttons gehen nicht mehr.",
+        "config.reset.delete": "Auch löschen",
+        "config.reset.delete.description": "Offene und geschlossene, ohne Transkripte zu speichern.",
+        "config.reset.done": "Das Ticket-System wurde zurückgesetzt.",
+        "config.reset.done_partly": "Das Ticket-System wurde zurückgesetzt, aber {{count}} Nachrichten oder Kanäle konnte ich nicht löschen. Lösche sie bitte selbst."
     }
 }

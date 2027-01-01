@@ -1750,6 +1750,21 @@
         "setup.name.choose": "Choose a name",
         "setup.name.change": "Change the name",
         "setup.name.missing": "Give the panel a name first. You do that in step 1.",
-        "setup.summary.name": "Name"
+        "setup.summary.name": "Name",
+        "page.reset.title": "Reset everything",
+        "page.reset.description": "Deletes the whole ticket system of this server, as if it had never been set up.",
+        "config.reset.details": "**Deleted:** all settings, categories, panels and their messages, the data of all tickets, statistics, ratings, blocks, duty times, reminders and logs or transcripts that are still waiting.\n**Stays:** log and transcript channels with everything in them, Discord categories and roles. You decide about the ticket channels in the next step.",
+        "config.resetAll": "Reset everything",
+        "config.resetFinal": "Yes, delete everything for good",
+        "config.reset.sure": "Are you really sure?",
+        "config.reset.sure_keep": "The whole ticket system is deleted. The ticket channels stay, but their buttons no longer work. This can't be undone.",
+        "config.reset.sure_delete": "The whole ticket system **and all ticket channels** are deleted, without saving transcripts. This can't be undone.",
+        "config.reset.channels": "What about the ticket channels?",
+        "config.reset.keep": "Keep them",
+        "config.reset.keep.description": "You can still read them, but their buttons no longer work.",
+        "config.reset.delete": "Delete them as well",
+        "config.reset.delete.description": "Open and closed ones, without saving transcripts.",
+        "config.reset.done": "The ticket system was reset.",
+        "config.reset.done_partly": "The ticket system was reset, but I couldn't delete {{count}} messages or channels. Please delete them yourself."
     }
 }
