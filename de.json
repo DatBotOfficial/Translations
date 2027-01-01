@@ -873,7 +873,26 @@
         "valorant_linked.rule": "Hat einen Valorant-Account verknüpft (`/link add`)",
         "valorant_rank.name": "Valorant-Rang",
         "valorant_rank.rule": "Mindestens **{{rank}}** in Valorant (`/link add`)",
-        "valorant_rank.rank": "Mindestrang"
+        "valorant_rank.rank": "Mindestrang",
+        "provider": "Hinzufügen von",
+        "provider.description": "Wähl einen Anbieter und dann, was Mitglieder brauchen.",
+        "provider.discord": "Discord",
+        "provider.clash_royale": "Clash Royale",
+        "provider.valorant": "Valorant",
+        "provider.count": "{{count}} Anforderungen",
+        "state.not_set_up": "Kommt bald",
+        "state.not_set_up.description": "Kommt bald. Noch kannst du sie nicht hinzufügen.",
+        "state.disabled": "Gerade abgeschaltet",
+        "state.disabled.description": "Gerade abgeschaltet, zum Beispiel weil es beim Anbieter Probleme gibt.",
+        "chosen": "Das brauchen Mitglieder",
+        "chosen.none": "Nichts. Alle können Tickets erstellen.",
+        "chosen.offline": "Kann gerade nicht geprüft werden. Es gilt, was du unten ausgewählt hast.",
+        "fallback": "Wenn sich etwas nicht prüfen lässt",
+        "fallback.description": "Zum Beispiel, wenn ein Anbieter offline ist. Es wird im Log festgehalten.",
+        "fallback.deny": "Kein Ticket erstellen",
+        "fallback.deny.logged": "Das Ticket wurde nicht erstellt.",
+        "fallback.allow": "Trotzdem erstellen",
+        "fallback.allow.logged": "Die Anforderung wurde übersprungen."
     },
     "tickets": {
         "permission.admin": "Admin",
@@ -1654,6 +1673,14 @@
         "setup.summary.extra": "Extra-Kanal",
         "setup.summary.transcripts": "Transkripte",
         "setup.summary.automatic": "Automatisch",
-        "setup.summary.log_title": "Log und Transkripte"
+        "setup.summary.log_title": "Log und Transkripte",
+        "create.requirements_offline": "Das lässt sich gerade nicht prüfen. Versuch es später nochmal:",
+        "event.requirement_offline": "Anforderung nicht prüfbar",
+        "log.general": "Allgemein",
+        "setup.requirements.title": "Anforderungen",
+        "setup.requirements.description": "Was brauchen Mitglieder, um ein Ticket zu erstellen? Optional.",
+        "setup.requirements.own": "Hat eigene Anforderungen",
+        "setup.summary.requirements": "Anforderungen",
+        "config.requirementsForAll": "Für alle Kategorien übernehmen"
     }
 }

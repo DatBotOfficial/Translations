@@ -873,7 +873,26 @@
         "valorant_linked.rule": "Linked a Valorant account (`/link add`)",
         "valorant_rank.name": "Valorant rank",
         "valorant_rank.rule": "At least **{{rank}}** in Valorant (`/link add`)",
-        "valorant_rank.rank": "Minimum rank"
+        "valorant_rank.rank": "Minimum rank",
+        "provider": "Add from",
+        "provider.description": "Choose a provider, then what members need.",
+        "provider.discord": "Discord",
+        "provider.clash_royale": "Clash Royale",
+        "provider.valorant": "Valorant",
+        "provider.count": "{{count}} requirements",
+        "state.not_set_up": "Coming soon",
+        "state.not_set_up.description": "Coming soon. You can't add these yet.",
+        "state.disabled": "Turned off at the moment",
+        "state.disabled.description": "Turned off at the moment, for example because the provider has problems.",
+        "chosen": "Members need",
+        "chosen.none": "Nothing. Everyone can create tickets.",
+        "chosen.offline": "Can't be checked at the moment. What you chose at the bottom applies.",
+        "fallback": "If something can't be checked",
+        "fallback.description": "For example when a provider is offline. It is noted in the log.",
+        "fallback.deny": "Don't create a ticket",
+        "fallback.deny.logged": "The ticket wasn't created.",
+        "fallback.allow": "Create it anyway",
+        "fallback.allow.logged": "The requirement was skipped."
     },
     "tickets": {
         "permission.admin": "Admin",
@@ -1654,6 +1673,14 @@
         "setup.summary.extra": "Extra channel",
         "setup.summary.transcripts": "Transcripts",
         "setup.summary.automatic": "Automatic",
-        "setup.summary.log_title": "Log and transcripts"
+        "setup.summary.log_title": "Log and transcripts",
+        "create.requirements_offline": "This can't be checked at the moment. Please try again later:",
+        "event.requirement_offline": "Requirement couldn't be checked",
+        "log.general": "General",
+        "setup.requirements.title": "Requirements",
+        "setup.requirements.description": "What do members need to create a ticket? Optional.",
+        "setup.requirements.own": "Has its own requirements",
+        "setup.summary.requirements": "Requirements",
+        "config.requirementsForAll": "Use for all categories"
     }
 }
