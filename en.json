@@ -1309,7 +1309,7 @@
         "setup.welcome.title": "Ticket setup",
         "setup.welcome.description": "Members click on a message, the bot opens a private ticket, your team answers. This wizard sets it up step by step. Nothing is created before the last step.",
         "setup.topics.title": "Topics",
-        "setup.topics.description": "What can members contact you about? Each topic becomes a category with a fitting form. You can change all of it later.",
+        "setup.topics.description": "What can members contact you about? Choose from the list or create your own topics. \"Edit\" changes name, emoji, description and questions.",
         "setup.channel.title": "Channels",
         "setup.channel.description": "Where does it all go?",
         "setup.channel.name": "create-ticket",
@@ -1347,6 +1347,16 @@
         "setup.log.description": "A private channel where the bot notes what happens and saves closed conversations.",
         "setup.summary.title": "Everything right?",
         "setup.summary.description": "With the button below the bot creates all of this.",
-        "setup.summary.new": "The bot creates one"
+        "setup.summary.new": "The bot creates one",
+        "setup.topics.create": "Create own topic",
+        "setup.topics.edit": "Edit topic",
+        "setup.topics.questions": "Questions: {{count}}",
+        "setup.topics.full": "The setup has room for {{max}} topics. Add more later in `/ticket settings`.",
+        "setup.topics.description_hint": "Members see it below the name in the menu.",
+        "setup.topics.other_emoji": "Or a different emoji",
+        "setup.topics.other_emoji_hint": "Paste an emoji, or the :name: of one from this server. Empty = the one chosen above",
+        "setup.topics.form": "Questions before the ticket opens",
+        "setup.topics.form_hint": "One per line, up to 5, with up to 45 characters each. Empty = no questions",
+        "setup.topics.form_invalid": "Please enter up to 5 questions with up to 45 characters each, one per line."
     }
 }

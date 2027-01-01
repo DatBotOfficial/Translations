@@ -1309,7 +1309,7 @@
         "setup.welcome.title": "Ticket-Setup",
         "setup.welcome.description": "Mitglieder klicken auf eine Nachricht, der Bot öffnet ein privates Ticket, dein Team antwortet. Hier richtest du das Schritt für Schritt ein. Erstellt wird erst im letzten Schritt etwas.",
         "setup.topics.title": "Themen",
-        "setup.topics.description": "Wobei können sich Mitglieder melden? Jedes Thema wird eine Kategorie mit passendem Formular. Später kannst du alles ändern.",
+        "setup.topics.description": "Wobei können sich Mitglieder melden? Wähle aus der Liste oder erstelle eigene Themen. Mit „Bearbeiten“ änderst du Name, Emoji, Beschreibung und Fragen.",
         "setup.channel.title": "Kanäle",
         "setup.channel.description": "Wo soll alles hin?",
         "setup.channel.name": "ticket-erstellen",
@@ -1347,6 +1347,16 @@
         "setup.log.description": "Ein privater Kanal, in dem der Bot alles festhält und abgeschlossene Gespräche speichert.",
         "setup.summary.title": "Alles richtig?",
         "setup.summary.description": "Mit dem Button unten erstellt der Bot das alles.",
-        "setup.summary.new": "Erstellt der Bot"
+        "setup.summary.new": "Erstellt der Bot",
+        "setup.topics.create": "Eigenes Thema erstellen",
+        "setup.topics.edit": "Thema bearbeiten",
+        "setup.topics.questions": "Fragen: {{count}}",
+        "setup.topics.full": "Im Setup ist Platz für {{max}} Themen. Weitere fügst du später in `/ticket settings` hinzu.",
+        "setup.topics.description_hint": "Sehen Mitglieder im Menü unter dem Namen.",
+        "setup.topics.other_emoji": "Oder ein anderes Emoji",
+        "setup.topics.other_emoji_hint": "Emoji einfügen oder den :namen: eines Server-Emojis. Leer = das oben ausgewählte",
+        "setup.topics.form": "Fragen, bevor das Ticket aufgeht",
+        "setup.topics.form_hint": "Eine pro Zeile, höchstens 5 mit je höchstens 45 Zeichen. Leer = keine Fragen",
+        "setup.topics.form_invalid": "Gib bitte höchstens 5 Fragen mit je höchstens 45 Zeichen ein, eine pro Zeile."
     }
 }
