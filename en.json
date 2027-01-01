@@ -1372,13 +1372,12 @@
         "question.max_length": "Maximum length",
         "question.length_hint": "In characters, up to {{max}}. Empty = no limit of your own",
         "question.length": "{{min}} to {{max}} characters",
-        "question.length_invalid": "The minimum length is greater than the maximum length.",
         "question.options": "Answers to choose from",
         "question.options_hint": "One per line, up to {{max}}",
-        "question.options_invalid": "Please enter 1 to {{max}} answers with up to 100 characters each, one per line.",
+        "question.options_invalid": "Please enter {{min}} to {{max}} answers with up to 100 characters each, one per line.",
         "question.max_choices": "How many at most?",
         "question.max_choices_hint": "From 1 to {{max}}",
-        "question.choices": "up to {{max}}",
+        "question.choices": "{{min}} to {{max}}",
         "question.type.menu": "Select menu",
         "question.type.radio": "Pick one",
         "question.type.checkboxes": "Pick several",
@@ -1389,6 +1388,10 @@
         "question.type.checkbox": "Checkbox",
         "files.too_large": "**{{file}}** is too large for me. Please send it here yourself.",
         "files.failed": "I couldn't pass on **{{file}}**. Please send it here yourself.",
-        "preset.general.field.topic": "What is it about?"
+        "preset.general.field.topic": "What is it about?",
+        "question.type.user_or_role": "User or role",
+        "question.min_choices": "How many at least?",
+        "question.min_choices_hint": "0 = members can leave it out",
+        "question.range_invalid": "The minimum is greater than the maximum."
     }
 }

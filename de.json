@@ -1372,13 +1372,12 @@
         "question.max_length": "Höchstlänge",
         "question.length_hint": "In Zeichen, bis {{max}}. Leer = keine eigene Grenze",
         "question.length": "{{min}} bis {{max}} Zeichen",
-        "question.length_invalid": "Die Mindestlänge ist größer als die Höchstlänge.",
         "question.options": "Antworten zur Auswahl",
         "question.options_hint": "Eine pro Zeile, höchstens {{max}}",
-        "question.options_invalid": "Gib bitte 1 bis {{max}} Antworten mit je höchstens 100 Zeichen ein, eine pro Zeile.",
+        "question.options_invalid": "Gib bitte {{min}} bis {{max}} Antworten mit je höchstens 100 Zeichen ein, eine pro Zeile.",
         "question.max_choices": "Wie viele höchstens?",
         "question.max_choices_hint": "Von 1 bis {{max}}",
-        "question.choices": "bis zu {{max}}",
+        "question.choices": "{{min}} bis {{max}}",
         "question.type.menu": "Auswahlmenü",
         "question.type.radio": "Eins auswählen",
         "question.type.checkboxes": "Mehrere auswählen",
@@ -1389,6 +1388,10 @@
         "question.type.checkbox": "Häkchen",
         "files.too_large": "**{{file}}** ist für mich zu groß. Schick sie bitte selbst hier rein.",
         "files.failed": "Ich konnte **{{file}}** nicht weitergeben. Schick sie bitte selbst hier rein.",
-        "preset.general.field.topic": "Worum geht es?"
+        "preset.general.field.topic": "Worum geht es?",
+        "question.type.user_or_role": "User oder Rolle",
+        "question.min_choices": "Wie viele mindestens?",
+        "question.min_choices_hint": "0 = Mitglieder dürfen es weglassen",
+        "question.range_invalid": "Das Minimum ist größer als das Maximum."
     }
 }
