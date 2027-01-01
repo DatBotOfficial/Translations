@@ -1372,7 +1372,6 @@
         "setup.message.hint_ticket": "Der Bot ersetzt: `{{user}}` durch eine Erwähnung des Users, `{{number}}` durch die Ticketnummer, `{{category}}` durch das Thema.",
         "setup.team.title": "Team und Rechte",
         "setup.team.description": "Welche Rollen kümmern sich um Tickets? Administratoren dürfen immer alles.",
-        "setup.team.missing": "Mindestens eine Rolle braucht „{{permission}}“.",
         "setup.notifications.title": "Benachrichtigungen",
         "setup.notifications.description": "Wer erfährt von neuen Tickets? Alles hier ist optional.",
         "setup.notifications.roles": "Diese Rollen werden bei jedem neuen Ticket erwähnt.",

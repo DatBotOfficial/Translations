@@ -1372,7 +1372,6 @@
         "setup.message.hint_ticket": "The bot replaces: `{{user}}` with a mention of the user, `{{number}}` with the ticket number, `{{category}}` with the topic.",
         "setup.team.title": "Team and permissions",
         "setup.team.description": "Which roles take care of tickets? Administrators can always do everything.",
-        "setup.team.missing": "At least one role needs \"{{permission}}\".",
         "setup.notifications.title": "Notifications",
         "setup.notifications.description": "Who finds out about a new ticket? All of this is optional.",
         "setup.notifications.roles": "These roles are mentioned for every new ticket.",
