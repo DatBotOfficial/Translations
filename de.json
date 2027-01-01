@@ -1506,6 +1506,7 @@
         "setup.order.empty_row": "Das geht so nicht: Reihe {{row}} ist leer, aber darunter stehen noch Buttons. Rücke sie nach oben.",
         "setup.order.empty_menu": "Das geht so nicht: Menü {{number}} ist leer, aber ein späteres nicht. Fülle erst Menü {{number}}.",
         "setup.order.nowhere": "Das geht so nicht: Diese Themen sind in keinem Menü: **{{names}}**",
+        "setup.order.autofix": "Automatisch beheben",
         "setup.channel.new_parent": "Neue Kategorie erstellen",
         "setup.channel.no_parent": "Ohne Kategorie",
         "setup.log.title": "Log",

@@ -1506,6 +1506,7 @@
         "setup.order.empty_row": "This doesn't work: row {{row}} is empty, but there are buttons below it. Move them up.",
         "setup.order.empty_menu": "This doesn't work: menu {{number}} is empty, but a later one isn't. Fill menu {{number}} first.",
         "setup.order.nowhere": "This doesn't work: these topics are in no menu: **{{names}}**",
+        "setup.order.autofix": "Fix automatically",
         "setup.channel.new_parent": "Create a new category",
         "setup.channel.no_parent": "Without a category",
         "setup.log.title": "Log",
